@@ -4,7 +4,9 @@
 
 # Foundable
 
-Meet Ted, your AI employee. He builds your website and helps run your business. Tell him your idea, and he can publish your site, draft your emails and social posts, and help you set up payments.
+**Build a business that runs on its own. Meet Ted, your AI employee.**
+
+Tell Ted your idea. He can build and publish your website, draft emails and social posts, and help you set up payments.
 
 ## Foundable plugin
 
