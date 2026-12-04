@@ -4,20 +4,12 @@
 
 # Foundable
 
-**AI for people with ideas.**
+Meet Ted, your AI employee. He builds your website and helps run your business. Tell him your idea, and he can publish your site, draft your emails and social posts, and help you set up payments.
 
-Foundable is an idea-to-profit platform that helps people turn rough ideas into
-useful products, grow demand, test pricing, launch, and earn. It coordinates
-those steps with AI; a launch, customer, or sale still depends on real-world
-validation.
+## Foundable plugin
 
-Start with one conversation:
+The [official Foundable plugin](https://github.com/Autono-Labs/foundable-plugin) connects Grok Bot and Grok Build to Ted. Ask him to update your website, see what he worked on this week, or check what needs your approval. The repository includes installation instructions and the MCP configuration.
 
-- **Build** — validate the idea and create something useful
-- **Grow** — find and reach the people it is meant to help
-- **Earn** — package, price, and make a real offer
-
-Foundable is operated by Autono Labs, Inc. and is publicly available with a
-free plan.
+Foundable is operated by Autono Labs, Inc. You can start with Ted for free.
 
 [Website](https://foundable.com/) · [Press](https://foundable.com/press) · [LinkedIn](https://www.linkedin.com/company/joinfoundable/) · [X](https://x.com/JoinFoundable)
