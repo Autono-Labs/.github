@@ -6,12 +6,14 @@
 
 **Build a business that runs on its own. Meet Ted, your AI employee.**
 
-Tell Ted your idea. He can build and publish your website, draft emails and social posts, and help you set up payments.
+[Foundable](https://foundable.com) gives business owners Ted, an AI employee who builds and publishes your website, connects domains, sets up payments with a 0% Foundable sales cut, and runs your email, phone, social media, videos, and ads in the background.
 
-## Foundable plugin
+Start with Ted for free, then scale on simple weekly usage plans as your business grows.
 
-The [official Foundable plugin](https://github.com/Autono-Labs/foundable-plugin) connects Grok Bot and Grok Build to Ted. Ask him to update your website, see what he worked on this week, or check what needs your approval. The repository includes installation instructions and the MCP configuration.
+## Official Foundable MCP server & plugin
 
-Foundable is operated by Autono Labs, Inc. You can start with Ted for free.
+The [official Foundable plugin](https://github.com/Autono-Labs/foundable-plugin) connects **ChatGPT, Claude, Grok, Muse, Cursor, and any MCP-compatible client** to Ted through Foundable's remote MCP server (`https://mcp.foundable.com/api/mcp`). Ask Ted to update your website, see what he worked on this week, or approve what is waiting for your OK.
 
-[Website](https://foundable.com/) · [Press](https://foundable.com/press) · [LinkedIn](https://www.linkedin.com/company/joinfoundable/) · [X](https://x.com/JoinFoundable)
+Foundable is operated by Autono Labs, Inc.
+
+[Website](https://foundable.com/) · [Pricing](https://foundable.com/pricing) · [Docs](https://docs.foundable.com) · [Blog](https://foundable.com/blog) · [Press](https://foundable.com/press) · [LinkedIn](https://www.linkedin.com/company/joinfoundable/) · [X](https://x.com/JoinFoundable)
