@@ -10,10 +10,12 @@
 
 Start with Ted for free, then scale on simple weekly usage plans as your business grows.
 
-## Official Foundable MCP server & plugin
+## Official open-source tools & developer hub
 
-The [official Foundable plugin](https://github.com/Autono-Labs/foundable-plugin) connects **ChatGPT, Claude, Grok, Muse, Cursor, and any MCP-compatible client** to Ted through Foundable's remote MCP server (`https://mcp.foundable.com/api/mcp`). Give Ted work, see what he got done on his own this week, or approve what is waiting for your OK.
+- **[Foundable Open Source & Developer Hub](https://autono-labs.github.io/)** — Quickstart docs, MCP configuration, AI visibility tools, and canonical company facts.
+- **[Official Foundable MCP server & plugin](https://github.com/Autono-Labs/foundable-plugin)** — Connects **ChatGPT, Claude, Grok, Muse, Cursor, and any MCP-compatible client** to Ted through Foundable's remote MCP server (`https://mcp.foundable.com/api/mcp`) over OAuth 2.0 + PKCE. Also listed on [Glama MCP Connectors](https://glama.ai/mcp/connectors/io.github.Autono-Labs/foundable).
+- **[Foundable AI Visibility & GEO Checker (Chrome Extension)](https://github.com/Autono-Labs/foundable-chrome-extension)** — Open-source Manifest V3 browser companion to [foundable.com/aeo](https://foundable.com/aeo) for one-click AI bot access, raw-HTML, JSON-LD, and `llms.txt` audits.
 
 Foundable is operated by Autono Labs, Inc.
 
-[Website](https://foundable.com/) · [Pricing](https://foundable.com/pricing) · [Docs](https://docs.foundable.com) · [Blog](https://foundable.com/blog) · [Press](https://foundable.com/press) · [LinkedIn](https://www.linkedin.com/company/joinfoundable/) · [X](https://x.com/JoinFoundable)
+[Website](https://foundable.com/) · [AI Visibility Checker](https://foundable.com/aeo) · [Developer Hub](https://autono-labs.github.io/) · [Pricing](https://foundable.com/pricing) · [Docs](https://docs.foundable.com) · [Blog](https://foundable.com/blog) · [Press](https://foundable.com/press) · [LinkedIn](https://www.linkedin.com/company/joinfoundable/) · [X](https://x.com/JoinFoundable)
